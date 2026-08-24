@@ -326,30 +326,6 @@ Although **0.6385** is the mathematically maximum feasible scale, the solution n
 
 The selected operating point is also close to the high-flow boundary of the compressor characteristic, so careful control of the throttle and inlet pressure would be important during an actual experiment.
 
----
-
-## 🗂️ Project Structure
-
-A typical repository structure is:
-
-```text
-ME302-Turbomachinery-Scale-Analysis/
-│
-├── README.md
-├── src/
-│   └── <analysis / calculation scripts>
-│
-├── data/
-│   └── <compressor characteristic data>
-│
-├── results/
-│   ├── compressor_characteristic.png
-│   └── pressure_vs_scale.png
-│
-└── report/
-    └── ME302_Project_Report.pdf
-```
-
 The ME302 project requires the final report along with the MATLAB/Python/Excel files used for the analysis.
 
 ---
